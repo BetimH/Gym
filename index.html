@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Your personal four-day muscle-building and six-pack workout tracker.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <title>SixPack Gym</title>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><div class="brand-icon">S</div><div><strong>SixPack Gym</strong><small>Your personal training tracker</small></div></div>
+    <button id="installBtn" class="install-btn" hidden>Install app</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">YOUR TRAINING PLAN</div>
+      <h1>Build muscle.<br><span>Reveal your abs.</span></h1>
+      <p>Four focused gym days. Track every set and build consistency.</p>
+      <div class="stats">
+        <div><b>4</b><small>GYM DAYS</small></div>
+        <div><b>3</b><small>AB SESSIONS</small></div>
+        <div><b>60 kg</b><small>START WEIGHT</small></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head"><div><div class="eyebrow">WEEKLY SPLIT</div><h2>Your workouts</h2></div><span class="week-pill">Tue · Wed · Fri · Sat</span></div>
+      <nav id="dayTabs" class="day-tabs" aria-label="Workout days"></nav>
+      <div id="workoutPanel"></div>
+    </section>
+
+    <section class="section progress-section">
+      <div class="eyebrow">YOUR PROGRESS</div><h2>Keep showing up.</h2>
+      <div class="progress-card">
+        <div class="progress-line"><span>This week's workouts</span><strong id="weekCount">0 / 4</strong></div>
+        <div class="track"><div id="weekBar"></div></div>
+        <p class="muted">Complete all exercises in a workout to mark that day finished.</p>
+      </div>
+      <div class="weight-card">
+        <div><strong>Weight log</strong><small>Record your morning weight</small></div>
+        <form id="weightForm"><input id="weightInput" type="number" min="30" max="250" step="0.1" placeholder="60.0" required><span>kg</span><button type="submit">Add</button></form>
+        <div id="weightHistory" class="weight-history"></div>
+      </div>
+    </section>
+
+    <section class="section tips">
+      <div class="eyebrow">YOUR STARTING TARGETS</div><h2>Daily basics</h2>
+      <div class="target-grid">
+        <div><small>CALORIES</small><b>~2,500</b><span>adjust to weight trend</span></div>
+        <div><small>PROTEIN</small><b>120 g</b><span>daily target</span></div>
+        <div><small>WATER</small><b>2.5–3 L</b><span>daily target</span></div>
+        <div><small>WEIGHT GAIN</small><b>0.1–0.25 kg</b><span>per week, roughly</span></div>
+      </div>
+      <p class="muted">These are starting estimates. Track your weekly average weight and adjust food intake gradually. Visible abs depend on both abdominal muscle development and body-fat levels.</p>
+    </section>
+  </main>
+
+  <footer>Made for your training. Your logs stay on this device.</footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
